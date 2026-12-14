@@ -1,7 +1,7 @@
 {
   "sailnumber": "FRA/FRA444",
   "country": "FRA",
-  "reference": "04330004QBO",
+  "reference": "043300052TV",
   "name": "QUATRE QUARTS 4",
   "rating": {
     "gph": 496.5,
@@ -26,7 +26,7 @@
     "builder": "Swan",
     "type": "SWAN 58",
     "designer": "German Frers",
-    "year": 2019,
+    "year": 2019.0,
     "sizes": {
       "loa": 17.942,
       "beam": 5.27,
@@ -42,7 +42,7 @@
     "stability_index": null,
     "cdl": 14.772,
     "division": "C",
-    "issue_date": "2026-05-19T14:10:52.387Z"
+    "issue_date": "2026-12-09T14:54:25.562Z"
   },
   "vpp": {
     "angles": [
@@ -159,7 +159,7 @@
       45.5,
       43.3,
       41.7,
-      41,
+      41.0,
       40.6,
       40.4,
       40.1,
@@ -177,8 +177,8 @@
       6.47
     ],
     "run_angle": [
-      138.3,
-      141.1,
+      138.4,
+      141.0,
       142.8,
       146.2,
       150.8,
